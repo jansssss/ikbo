@@ -1,0 +1,23 @@
+{
+  "name": "ikbo",
+  "version": "0.1.0",
+  "description": "직관캘린더 - 응원팀 KBO 경기 일정을 휴대폰 캘린더로 (비공식 팬 서비스)",
+  "scripts": {
+    "dev": "node scripts/build-calendars.mjs && next dev",
+    "calendars": "node scripts/build-calendars.mjs",
+    "prebuild": "node scripts/build-calendars.mjs",
+    "build": "next build"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "pretendard": "^1.3.9"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,53 @@
+name: 사이트 배포 (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      # Pages 설정을 읽어 기본 경로를 정합니다.
+      # github.io/ikbo 로 열 때는 '/ikbo', ikbo.co.kr 도메인을 연결하면 빈 값이 됩니다.
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - run: npm ci
+
+      # 캘린더 파일(.ics)과 sitemap을 만든 뒤 정적 사이트를 빌드합니다.
+      - run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          NEXT_TELEMETRY_DISABLED: 1
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

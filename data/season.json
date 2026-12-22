@@ -1,0 +1,14 @@
+{
+  "season": 2027,
+  "openingDay": "2027-03-20",
+  "scheduleAnnounced": "2026-12-18",
+  "gamesPerTeam": 144,
+  "totalGames": 720,
+  "scheduleStatus": "opening-only",
+  "scheduleStatusNote": "KBO가 2026년 12월 18일 발표한 2027 정규시즌 개막전 5경기만 반영되어 있습니다. 경기 시간과 나머지 일정은 공식 일정 파일을 반영하는 대로 채웁니다.",
+  "facts": [
+    "6월부터 9월 12일까지 열리는 주말·공휴일 경기는 모두 오후 6시에 시작해요.",
+    "3~5월 창원에서 열리는 토요일 경기(공휴일 제외)도 햇빛 때문에 오후 6시에 시작해요."
+  ],
+  "siteUrl": "https://ikbo.co.kr"
+}

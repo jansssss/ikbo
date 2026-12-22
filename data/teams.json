@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "kia",
+    "name": "KIA 타이거즈",
+    "short": "KIA",
+    "city": "광주",
+    "stadiumShort": "광주",
+    "stadium": "광주-기아 챔피언스 필드",
+    "color": "#EA0029",
+    "ticketVendor": "티켓링크",
+    "ticketUrl": "https://www.ticketlink.co.kr/sports",
+    "officialUrl": "https://www.tigers.co.kr"
+  },
+  {
+    "slug": "samsung",
+    "name": "삼성 라이온즈",
+    "short": "삼성",
+    "city": "대구",
+    "stadiumShort": "대구",
+    "stadium": "대구삼성라이온즈파크",
+    "color": "#074CA1",
+    "ticketVendor": "티켓링크",
+    "ticketUrl": "https://www.ticketlink.co.kr/sports",
+    "officialUrl": "https://www.samsunglions.com"
+  },
+  {
+    "slug": "lg",
+    "name": "LG 트윈스",
+    "short": "LG",
+    "city": "서울",
+    "stadiumShort": "잠실",
+    "stadium": "잠실야구장",
+    "color": "#C30452",
+    "ticketVendor": "티켓링크",
+    "ticketUrl": "https://www.ticketlink.co.kr/sports",
+    "officialUrl": "https://www.lgtwins.com"
+  },
+  {
+    "slug": "doosan",
+    "name": "두산 베어스",
+    "short": "두산",
+    "city": "서울",
+    "stadiumShort": "잠실",
+    "stadium": "잠실야구장",
+    "color": "#131230",
+    "ticketVendor": "NOL 티켓",
+    "ticketUrl": "https://nol.yanolja.com/ticket",
+    "officialUrl": "https://www.doosanbears.com"
+  },
+  {
+    "slug": "kt",
+    "name": "KT 위즈",
+    "short": "KT",
+    "city": "수원",
+    "stadiumShort": "수원",
+    "stadium": "수원 KT 위즈 파크",
+    "color": "#1B1A1A",
+    "ticketVendor": "티켓링크",
+    "ticketUrl": "https://www.ticketlink.co.kr/sports",
+    "officialUrl": "https://www.ktwiz.co.kr"
+  },
+  {
+    "slug": "ssg",
+    "name": "SSG 랜더스",
+    "short": "SSG",
+    "city": "인천",
+    "stadiumShort": "문학",
+    "stadium": "인천 SSG 랜더스필드",
+    "color": "#CE0E2D",
+    "ticketVendor": "SSG.COM",
+    "ticketUrl": "https://www.ssglanders.com",
+    "officialUrl": "https://www.ssglanders.com"
+  },
+  {
+    "slug": "lotte",
+    "name": "롯데 자이언츠",
+    "short": "롯데",
+    "city": "부산",
+    "stadiumShort": "사직",
+    "stadium": "사직야구장",
+    "color": "#041E42",
+    "ticketVendor": "구단 홈페이지·앱",
+    "ticketUrl": "https://www.giantsclub.com",
+    "officialUrl": "https://www.giantsclub.com"
+  },
+  {
+    "slug": "nc",
+    "name": "NC 다이노스",
+    "short": "NC",
+    "city": "창원",
+    "stadiumShort": "창원",
+    "stadium": "창원NC파크",
+    "color": "#315288",
+    "ticketVendor": "구단 홈페이지·앱",
+    "ticketUrl": "https://www.ncdinos.com",
+    "officialUrl": "https://www.ncdinos.com"
+  },
+  {
+    "slug": "hanwha",
+    "name": "한화 이글스",
+    "short": "한화",
+    "city": "대전",
+    "stadiumShort": "대전",
+    "stadium": "대전 한화생명 볼파크",
+    "color": "#FC4E00",
+    "ticketVendor": "티켓링크",
+    "ticketUrl": "https://www.ticketlink.co.kr/sports",
+    "officialUrl": "https://www.hanwhaeagles.co.kr"
+  },
+  {
+    "slug": "kiwoom",
+    "name": "키움 히어로즈",
+    "short": "키움",
+    "city": "서울",
+    "stadiumShort": "고척",
+    "stadium": "고척스카이돔",
+    "color": "#820024",
+    "ticketVendor": "NOL 티켓",
+    "ticketUrl": "https://nol.yanolja.com/ticket",
+    "officialUrl": "https://www.heroesbaseball.co.kr"
+  }
+]
