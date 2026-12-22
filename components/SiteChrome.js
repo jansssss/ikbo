@@ -1,15 +1,12 @@
 import Link from 'next/link';
-import { CalendarIcon } from './Icons';
+import Logo from './Logo';
 
 export function Header() {
   return (
     <header className="shell topbar">
       <Link href="/" className="brand" aria-label="직관캘린더 처음 화면">
-        <span className="brand-mark">
-          <CalendarIcon width={19} height={19} />
-        </span>
-        <span>직관캘린더</span>
-        <span className="brand-domain">ikbo.co.kr</span>
+        <Logo className="brand-logo" />
+        <span className="brand-name">직관캘린더</span>
       </Link>
       <nav className="topnav" aria-label="주요 메뉴">
         <Link href="/#teams">구단 고르기</Link>

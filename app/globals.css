@@ -99,32 +99,98 @@ p {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 14px;
   color: var(--ink);
-  font-weight: 800;
-  font-size: 19px;
-  letter-spacing: -0.02em;
 }
 
 .brand:hover {
   text-decoration: none;
 }
 
-.brand-mark {
-  width: 34px;
-  height: 34px;
-  border-radius: 11px;
-  background: linear-gradient(150deg, #6f7bff, var(--indigo-deep));
-  display: grid;
-  place-items: center;
-  color: #fff;
+.brand-logo {
   flex: none;
 }
 
-.brand-domain {
-  font-weight: 500;
-  font-size: 13px;
-  color: var(--muted);
+.brand-name {
+  padding-left: 14px;
+  border-left: 1px solid #c9cff0;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: -0.01em;
+}
+
+/* 로고 움직임 (components/Logo.js): 3.6초마다 반복
+   i의 점이 두 번 튀고 높이 올라 좌우를 살핀 뒤 착지, 새는 고개를 들어 따라보고 눈을 깜빡이며, o의 공이 반 바퀴 굴러요. */
+.ik-hop { animation: ik-hop 3.6s infinite; }
+.ik-sq, .ik-stem { transform-box: fill-box; transform-origin: 50% 100%; }
+.ik-sq { animation: ik-sq 3.6s infinite; }
+.ik-stem { animation: ik-stem 3.6s infinite; }
+.ik-spin { transform-box: fill-box; transform-origin: 50% 50%; animation: ik-spin 3.6s infinite; }
+.ik-head { transform-box: fill-box; transform-origin: 50% 50%; animation: ik-head 3.6s infinite; }
+.ik-eye { transform-box: fill-box; transform-origin: 50% 50%; animation: ik-blink 3.6s infinite; }
+
+@keyframes ik-hop {
+  0% { transform: translate(0, 0); animation-timing-function: cubic-bezier(.2, .8, .35, 1); }
+  9% { transform: translate(0, -24px); animation-timing-function: cubic-bezier(.6, 0, .85, .4); }
+  17% { transform: translate(0, 0); animation-timing-function: cubic-bezier(.2, .8, .35, 1); }
+  23% { transform: translate(0, -11px); animation-timing-function: cubic-bezier(.6, 0, .85, .4); }
+  29% { transform: translate(0, 0); animation-timing-function: cubic-bezier(.2, .8, .35, 1); }
+  40% { transform: translate(7px, -36px); animation-timing-function: ease-in-out; }
+  47% { transform: translate(-7px, -34px); animation-timing-function: cubic-bezier(.6, 0, .85, .4); }
+  55% { transform: translate(0, 0); animation-timing-function: cubic-bezier(.2, .8, .35, 1); }
+  60% { transform: translate(0, -5px); animation-timing-function: cubic-bezier(.6, 0, .85, .4); }
+  65%, 100% { transform: translate(0, 0); }
+}
+
+@keyframes ik-sq {
+  0% { transform: scale(1, 1); }
+  3% { transform: scale(.9, 1.12); }
+  9% { transform: scale(1, 1); }
+  15% { transform: scale(.93, 1.08); }
+  17% { transform: scale(1.2, .78); }
+  20% { transform: scale(.94, 1.07); }
+  23% { transform: scale(1, 1); }
+  28% { transform: scale(.96, 1.04); }
+  29% { transform: scale(1.12, .88); }
+  32% { transform: scale(.9, 1.12); }
+  40% { transform: scale(1, 1); }
+  53% { transform: scale(.92, 1.1); }
+  55% { transform: scale(1.22, .76); }
+  58% { transform: scale(.97, 1.03); }
+  60% { transform: scale(1, 1); }
+  65% { transform: scale(1.07, .93); }
+  68%, 100% { transform: scale(1, 1); }
+}
+
+@keyframes ik-stem {
+  0%, 15% { transform: scale(1, 1); }
+  17% { transform: scale(1.04, .93); }
+  21%, 28% { transform: scale(1, 1); }
+  29% { transform: scale(1.02, .965); }
+  32%, 53% { transform: scale(1, 1); }
+  55% { transform: scale(1.05, .91); }
+  59%, 100% { transform: scale(1, 1); }
+}
+
+@keyframes ik-spin {
+  0%, 55% { transform: rotate(0deg); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
+  76%, 100% { transform: rotate(180deg); }
+}
+
+@keyframes ik-head {
+  0%, 15% { transform: rotate(0deg); }
+  18% { transform: rotate(9deg); }
+  23%, 31% { transform: rotate(0deg); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
+  40% { transform: rotate(-16deg); animation-timing-function: ease-in-out; }
+  47% { transform: rotate(-7deg); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
+  56% { transform: rotate(6deg); animation-timing-function: ease-in-out; }
+  62%, 100% { transform: rotate(0deg); }
+}
+
+@keyframes ik-blink {
+  0%, 66%, 71%, 100% { transform: scale(1, 1); }
+  68.5% { transform: scale(1, .1); }
 }
 
 .topnav {
@@ -1088,7 +1154,7 @@ main {
     column-gap: 10px;
   }
 
-  .brand-domain {
+  .brand-name {
     display: none;
   }
 

@@ -1,14 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#6f7bff"/>
-      <stop offset="1" stop-color="#4652e6"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="18" fill="url(#g)"/>
-  <g fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="14" y="17" width="36" height="32" rx="7"/>
-    <path d="M24 12v9M40 12v9M14 28h36"/>
-  </g>
-  <circle cx="32" cy="38.5" r="5" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-58 -58 116 116">
+  <mask id="cut" maskUnits="userSpaceOnUse" x="-58" y="-58" width="116" height="116">
+    <circle cx="0" cy="0" r="56" fill="#fff"/><g fill="#000"><circle cx="-1" cy="15" r="22.5"/><circle cx="17" cy="-12" r="13.5"/><path d="M29.87 -7.92L20.45 21.8L-15.53 -2.18L8.28 -22.31ZM-10.86 35.22L-59.45 53.53L-22.14 22.7L-1 15Z"/></g><path d="M9 1Q5 23 -17 27" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><g><circle cx="17" cy="-12" r="30" fill="none"/><path d="M17 -12L23.34 -23.92L37.67 -22.08L30.29 -9.66Z" fill="#000"/><circle cx="21.5" cy="-15.5" r="4.6" fill="#fff"/></g>
+  </mask>
+  <rect x="-58" y="-58" width="116" height="116" fill="#4e5bf0" mask="url(#cut)"/>
 </svg>
