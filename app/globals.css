@@ -99,7 +99,7 @@ p {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 14px;
+  min-height: 44px;
   color: var(--ink);
 }
 
@@ -109,15 +109,6 @@ p {
 
 .brand-logo {
   flex: none;
-}
-
-.brand-name {
-  padding-left: 14px;
-  border-left: 1px solid #c9cff0;
-  font-weight: 700;
-  font-size: 15px;
-  line-height: 20px;
-  letter-spacing: -0.01em;
 }
 
 /* 로고 움직임 (components/Logo.js): 3.6초마다 반복
@@ -1152,10 +1143,6 @@ main {
   .timeline {
     grid-template-columns: 52px minmax(0, 1fr);
     column-gap: 10px;
-  }
-
-  .brand-name {
-    display: none;
   }
 
   .season-row {

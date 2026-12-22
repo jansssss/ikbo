@@ -4,7 +4,7 @@
 // 도형 좌표는 디자인 캔버스의 로고에서 그대로 옮겼으니 손으로 고치지 마세요.
 export default function Logo({ className }) {
   return (
-    <svg className={className} width="125.78" height="36" viewBox="-3 4 559 160" aria-hidden="true" focusable="false" style={{ display: 'block', overflow: 'visible' }}>
+    <svg className={className} width="83.85" height="24" viewBox="-3 4 559 160" aria-hidden="true" focusable="false" style={{ display: 'block', overflow: 'visible' }}>
       <g transform="translate(73 89) scale(1.30357)">
         <circle cx="0" cy="0" r="56" fill="#4e5bf0" />
         <g fill="none" stroke="#eef1ff" strokeLinecap="round" strokeLinejoin="round">
