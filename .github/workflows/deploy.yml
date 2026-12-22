@@ -33,9 +33,12 @@ jobs:
       - run: npm ci
 
       # 캘린더 파일(.ics)과 sitemap을 만든 뒤 정적 사이트를 빌드합니다.
+      # SITE_URL도 Pages 설정에서 읽습니다: 지금은 https://jansssss.github.io/ikbo,
+      # 도메인을 연결하면 https://ikbo.co.kr 이 되어 canonical·sitemap·캘린더 링크가 함께 바뀝니다.
       - run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
           NEXT_TELEMETRY_DISABLED: 1
 
       - uses: actions/upload-pages-artifact@v4

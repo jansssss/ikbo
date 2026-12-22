@@ -53,7 +53,7 @@ export default function GuidePage() {
           구단별 캘린더 주소
         </h2>
         <p className="section-sub">구글 캘린더의 &lsquo;URL로 추가&rsquo;에 붙여 넣는 주소예요.</p>
-        <CalendarAddresses teams={teams} defaultOrigin={process.env.SITE_URL || season.siteUrl} />
+        <CalendarAddresses teams={teams} defaultOrigin={new URL(process.env.SITE_URL || season.siteUrl).origin} />
       </section>
 
       <section className="panel faq" aria-labelledby="faq-title">
